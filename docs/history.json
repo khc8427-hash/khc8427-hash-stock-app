@@ -435,14 +435,14 @@
  {
   "date": "2026-12-16",
   "recommendation": {
-   "code": "003670",
-   "name": "포스코퓨처엠",
-   "close": 183400,
+   "code": "352820",
+   "name": "하이브",
+   "close": 189100,
    "score": 5,
-   "rsi": 61.3,
-   "ret60_pct": 0.66,
-   "range_low": 159504,
-   "range_high": 210876,
+   "rsi": 60.1,
+   "ret60_pct": 11.3,
+   "range_low": 166085,
+   "range_high": 215304,
    "reasons": [
     "종가가 20일선 위",
     "20일선이 60일선 위",
